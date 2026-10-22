@@ -11,7 +11,7 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-2 Short Video-Aula](https://drive.google.com/file/d/1Q7e3dfDgZRoGzbwNg83ybXvjBBVDBG5C/view?usp=drive_link)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-3 Short Video-Aula](https://drive.google.com/file/d/1tJ0jCc2V49GgEVh9zQY5j20VUp1vhhw3/view?usp=drive_link)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-4 Short Video-Aula](https://drive.google.com/file/d/1fOBhfOwAb5wl1or9ohnI7AC_ys14mBto/view?usp=drive_link)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-5 Short Video-Aula]()<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-5 Short Video-Aula](https://drive.google.com/file/d/1uCybq4nlMbDfWbxpB2NjMboKsV3Ntr9I/view?usp=drive_link)<br>
 <!--       [Atividade Pratica](https://drive.google.com/file/d/1aOEd0llCDWQcNq7I_-Ky6kttsbtXQSWN/view?usp=sharing)<br>
        [Roteiro](https://drive.google.com/file/d/1lOAoMhVtvCVjnqd3qclhsrhAZpkBMStF/view?usp=sharing)<br>-->
 3. [Aula 3 - 22/10](https://drive.google.com/file/d/1U_z2zrZuqaSU_ABATGvuaEeCZb2Ta8gA/view?usp=sharing) - NOVO<br>
