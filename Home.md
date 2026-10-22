@@ -7,6 +7,11 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 1. [Aula 1 - 20/10](https://drive.google.com/file/d/1qgjT8offkUmOO-zJomnaDUwVPeAjZXGW/view?usp=drive_link) - [Atividade Pesquisa Remota](https://docs.google.com/document/d/1dSeCgDQuDuqjFP2ZcKMg84Ca-qrLtP3Z/edit?usp=drive_link&ouid=114863655061148423308&rtpof=true&sd=true)<br>
 
 2. [Aula 2 - 21/10](https://drive.google.com/file/d/1i9erS8TgoFWxFSxe1DuyW2tmqvtWkEvB/view?usp=sharing)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-1 Short Video-Aula](https://drive.google.com/file/d/1wqeLC5KAF7p_M3l-nSCQc-X-dVthGkrH/view?usp=drive_link)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-2 Short Video-Aula](https://drive.google.com/file/d/1Q7e3dfDgZRoGzbwNg83ybXvjBBVDBG5C/view?usp=drive_link)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-3 Short Video-Aula](https://drive.google.com/file/d/1tJ0jCc2V49GgEVh9zQY5j20VUp1vhhw3/view?usp=drive_link)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-4 Short Video-Aula](https://drive.google.com/file/d/1fOBhfOwAb5wl1or9ohnI7AC_ys14mBto/view?usp=drive_link)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-5 Short Video-Aula]()<br>
 <!--       [Atividade Pratica](https://drive.google.com/file/d/1aOEd0llCDWQcNq7I_-Ky6kttsbtXQSWN/view?usp=sharing)<br>
        [Roteiro](https://drive.google.com/file/d/1lOAoMhVtvCVjnqd3qclhsrhAZpkBMStF/view?usp=sharing)<br>-->
 3. [Aula 3 - 22/10](https://drive.google.com/file/d/1U_z2zrZuqaSU_ABATGvuaEeCZb2Ta8gA/view?usp=sharing) - NOVO<br>
