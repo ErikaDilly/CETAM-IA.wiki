@@ -6,11 +6,11 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 ## Aulas de Processamento de Linguagem Natural (PLN) e Chatbots<br>
 1. [Aula 1 - 20/10](https://drive.google.com/file/d/1qgjT8offkUmOO-zJomnaDUwVPeAjZXGW/view?usp=drive_link) - [Atividade Pesquisa Remota](https://docs.google.com/document/d/1dSeCgDQuDuqjFP2ZcKMg84Ca-qrLtP3Z/edit?usp=drive_link&ouid=114863655061148423308&rtpof=true&sd=true)<br>
 
-2. [Aula 2 - 21/10](https://drive.google.com/file/d/1i9erS8TgoFWxFSxe1DuyW2tmqvtWkEvB/view?usp=sharing) - NOVO<br>
+2. [Aula 2 - 21/10](https://drive.google.com/file/d/1i9erS8TgoFWxFSxe1DuyW2tmqvtWkEvB/view?usp=sharing)<br>
 <!--       [Atividade Pratica](https://drive.google.com/file/d/1aOEd0llCDWQcNq7I_-Ky6kttsbtXQSWN/view?usp=sharing)<br>
-       [Roteiro](https://drive.google.com/file/d/1lOAoMhVtvCVjnqd3qclhsrhAZpkBMStF/view?usp=sharing)<br>
-3. [Aula 3 - 21/09](https://drive.google.com/file/d/1ZtezvFedvbnky6T6KAoREHtGqXUtX04K/view?usp=sharing)<br>
-4. [Aula 4 - 22/09](Prática em Laboratório)<br>
+       [Roteiro](https://drive.google.com/file/d/1lOAoMhVtvCVjnqd3qclhsrhAZpkBMStF/view?usp=sharing)<br>-->
+3. [Aula 3 - 22/10](https://drive.google.com/file/d/1U_z2zrZuqaSU_ABATGvuaEeCZb2Ta8gA/view?usp=sharing) - NOVO<br>
+<!--4. [Aula 4 - 22/09](Prática em Laboratório)<br>
 5. [Aula 5 - 23/09 -> Atividadade Pratica](https://drive.google.com/file/d/10oFlTCbruLOORiLhk5Kdn5PH0_ZRBkRk/view?usp=drive_link)<br>
 6. [Aula 6 - 24/09](https://drive.google.com/file/d/1fyjgMNYv1hYIkiWHeho_9YYEMLOnfGhS/view?usp=sharing)<br>
 7. [Aula 7 - 25/09](https://drive.google.com/file/d/1XemeOVBE-txT0ZPp2xNuLXEowdUX-vbQ/view?usp=sharing)<br>
