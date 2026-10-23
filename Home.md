@@ -14,8 +14,8 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-5 Short Video-Aula](https://drive.google.com/file/d/1uCybq4nlMbDfWbxpB2NjMboKsV3Ntr9I/view?usp=drive_link)<br>
 <!--       [Atividade Pratica](https://drive.google.com/file/d/1aOEd0llCDWQcNq7I_-Ky6kttsbtXQSWN/view?usp=sharing)<br>
        [Roteiro](https://drive.google.com/file/d/1lOAoMhVtvCVjnqd3qclhsrhAZpkBMStF/view?usp=sharing)<br>-->
-3. [Aula 3 - 22/10](https://drive.google.com/file/d/1U_z2zrZuqaSU_ABATGvuaEeCZb2Ta8gA/view?usp=sharing) - NOVO<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Collab da professora - Demonstração Guiada](https://colab.research.google.com/drive/1IxCAqIgJlduwQy9hDnLJCxPUQPa23Ik2#scrollTo=JeoJP82Xxz-b)<br>
+3. [Aula 3 - 22/10](https://drive.google.com/file/d/1U_z2zrZuqaSU_ABATGvuaEeCZb2Ta8gA/view?usp=sharing)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Collab da professora - Demonstração Laboratório Guiado](https://colab.research.google.com/drive/1IxCAqIgJlduwQy9hDnLJCxPUQPa23Ik2#scrollTo=JeoJP82Xxz-b) - NOVO<br>
 
 <!--4. [Aula 4 - 22/09](Prática em Laboratório)<br>
 5. [Aula 5 - 23/09 -> Atividadade Pratica](https://drive.google.com/file/d/10oFlTCbruLOORiLhk5Kdn5PH0_ZRBkRk/view?usp=drive_link)<br>
