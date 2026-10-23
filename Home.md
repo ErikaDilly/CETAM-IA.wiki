@@ -17,6 +17,7 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Collab da professora - Demonstração Laboratório Guiado](https://colab.research.google.com/drive/1IxCAqIgJlduwQy9hDnLJCxPUQPa23Ik2#scrollTo=JeoJP82Xxz-b)<br>
 
 4. [Aula 4 - 23/10](https://drive.google.com/file/d/1laBg1dt8-tmsMb8BHzEXoZpO2zcYTMNC/view?usp=drive_link) - NOVO<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Collab da professora - Demonstração Laboratório Guiado](https://colab.research.google.com/drive/1Q6HqqfQxFmqwrDz8aiQdCeZQXL0qgN0i)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Material Complementar:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 📹[Entenda o que é Bag of Words para fazer Análise de Sentimentos | ML do Básico ao Aplicado
 ](https://www.youtube.com/watch?v=xhwN5-67Yfs)<br>
