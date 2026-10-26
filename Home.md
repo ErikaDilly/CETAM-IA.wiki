@@ -16,7 +16,7 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 3. [Aula 3 - 22/10](https://drive.google.com/file/d/1U_z2zrZuqaSU_ABATGvuaEeCZb2Ta8gA/view?usp=sharing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Collab da professora - Demonstração Laboratório Guiado](https://colab.research.google.com/drive/1IxCAqIgJlduwQy9hDnLJCxPUQPa23Ik2#scrollTo=JeoJP82Xxz-b)<br>
 
-4. [Aula 4 - 23/10](https://drive.google.com/file/d/1laBg1dt8-tmsMb8BHzEXoZpO2zcYTMNC/view?usp=drive_link) - NOVO<br>
+4. [Aula 4 - 23/10](https://drive.google.com/file/d/1laBg1dt8-tmsMb8BHzEXoZpO2zcYTMNC/view?usp=drive_link)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Collab da professora - Demonstração Laboratório Guiado](https://colab.research.google.com/drive/1Q6HqqfQxFmqwrDz8aiQdCeZQXL0qgN0i)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* Material Complementar:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 📹[Entenda o que é Bag of Words para fazer Análise de Sentimentos | ML do Básico ao Aplicado
@@ -24,8 +24,8 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[Modelo de saco de palavras Python: Um guia completo](https://www.datacamp.com/pt/tutorial/python-bag-of-words-model)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[Uma introdução ao Bag of Words e como programá-lo em Python para PLN](https://www.freecodecamp.org/portuguese/news/uma-introducao-ao-bag-of-words-e-como-programa-lo-em-python-para-nlp/)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[O que é um saco de palavras?](https://www.ibm.com/br-pt/think/topics/bag-of-words)<br>
-<!--5. [Aula 5 - 23/09 -> Atividadade Pratica](https://drive.google.com/file/d/10oFlTCbruLOORiLhk5Kdn5PH0_ZRBkRk/view?usp=drive_link)<br>
-6. [Aula 6 - 24/09](https://drive.google.com/file/d/1fyjgMNYv1hYIkiWHeho_9YYEMLOnfGhS/view?usp=sharing)<br>
+5. [Aula 5 - 26/10](https://drive.google.com/file/d/1G6EnrlQ5bvPYWo0s1n5CC3FXaDXN5exZ/view?usp=drive_link) - NOVO<br>
+<!--6. [Aula 6 - 24/09](https://drive.google.com/file/d/1fyjgMNYv1hYIkiWHeho_9YYEMLOnfGhS/view?usp=sharing)<br>
 7. [Aula 7 - 25/09](https://drive.google.com/file/d/1XemeOVBE-txT0ZPp2xNuLXEowdUX-vbQ/view?usp=sharing)<br>
          [Script SQL — Massa de Dados "Operação Fênix" (FPS)](https://drive.google.com/file/d/1FFzMdjeOUzViHps3cIIdfaLlLBMZtpN4/view?usp=sharing)<br>
 8. [Aula 8 - 28/09](https://drive.google.com/file/d/1GHdVbYk6r1up83u55HAG3rYkRbjoO0dw/view?usp=sharing)<br>-->
