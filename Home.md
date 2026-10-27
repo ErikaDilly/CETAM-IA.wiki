@@ -1,7 +1,11 @@
-Welcome to the CETAM-IA wiki!
-
-Bem-vindo a wiki de estudos de Inteligência Artificial!<br>
+# CETAM-IA — Wiki de Estudos
+Bem-vindo(a) à wiki de estudos de Inteligência Artificial!<br>
 Aqui você terá acesso aos materiais complementares para estudo.<br>
+
+🎓 Instituição: CETAM<br>
+📚 Módulo: Processamento de Linguagem Natural (PLN) e Chatbots<br>
+📅 Período: Outubro de 2026<br>
+📌 Como usar: clique nos links de cada aula para acessar slides, vídeos, atividades e materiais complementares.<br>
 
 ## Aulas de Processamento de Linguagem Natural (PLN) e Chatbots<br>
 1. [Aula 1 - 20/10](https://drive.google.com/file/d/1qgjT8offkUmOO-zJomnaDUwVPeAjZXGW/view?usp=drive_link) - [Atividade Pesquisa Remota](https://docs.google.com/document/d/1dSeCgDQuDuqjFP2ZcKMg84Ca-qrLtP3Z/edit?usp=drive_link&ouid=114863655061148423308&rtpof=true&sd=true)<br>
