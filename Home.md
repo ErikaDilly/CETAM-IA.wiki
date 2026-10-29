@@ -8,7 +8,8 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 📌 Como usar: clique nos links de cada aula para acessar slides, vídeos, atividades e materiais complementares.<br>
 
 ## Aulas de Processamento de Linguagem Natural (PLN) e Chatbots<br>
-1. [Aula 1 - 20/10](https://drive.google.com/file/d/1qgjT8offkUmOO-zJomnaDUwVPeAjZXGW/view?usp=drive_link) - [Atividade Pesquisa Remota](https://docs.google.com/document/d/1dSeCgDQuDuqjFP2ZcKMg84Ca-qrLtP3Z/edit?usp=drive_link&ouid=114863655061148423308&rtpof=true&sd=true)<br>
+1. [Aula 1 - 20/10](https://drive.google.com/file/d/1qgjT8offkUmOO-zJomnaDUwVPeAjZXGW/view?usp=drive_link): Introdução ao PLN e Chatbots<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- [Atividade Pesquisa Remota](https://docs.google.com/document/d/1dSeCgDQuDuqjFP2ZcKMg84Ca-qrLtP3Z/edit?usp=drive_link&ouid=114863655061148423308&rtpof=true&sd=true)<br>
 
 2. [Aula 2 - 21/10](https://drive.google.com/file/d/1i9erS8TgoFWxFSxe1DuyW2tmqvtWkEvB/view?usp=sharing): Pré-processamento Textual: Preparar e Normalizar Dados para NLP<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2-1 Short Video-Aula](https://drive.google.com/file/d/1wqeLC5KAF7p_M3l-nSCQc-X-dVthGkrH/view?usp=drive_link)<br>
@@ -31,7 +32,7 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 
 5. [Aula 5 - 26/10](https://drive.google.com/file/d/1G6EnrlQ5bvPYWo0s1n5CC3FXaDXN5exZ/view?usp=drive_link): Representações de Texto: do BoW aos Embeddings<br>
 
-6. [Aula 6 - 27/10](https://drive.google.com/file/d/1Ff1nxT3JSkzOeGWRY7X8HTDIETLccqYi/view?usp=drive_link): Classificadores Clássicos para Texto: Naive Bayes, Regressão Logística e SVM<br>
+6. [Aula 6 - 27/10](https://drive.google.com/file/d/1Ff1nxT3JSkzOeGWRY7X8HTDIETLccqYi/view?usp=drive_link): Classificadores Clássicos para Texto: Naive Bayes, Regressão Logística e SVM (NOVO)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[ATIVIDADE DE PESQUISA em LABORATORIO](https://drive.google.com/file/d/1lVCnRYOH-yOCuc4s1SOAJ49486_ovpS8/view?usp=drive_link)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[Dataset: intents_lab_26-10.csv](https://drive.google.com/file/d/1CxTWGUtrfcFJyHf23z6713PHUtFZUqVH/view?usp=sharing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[Snippet - Ponto de Partida](https://colab.research.google.com/drive/1596R1QQOJqmbX4XXtvYUUDbNpgKEI56a)<br>
