@@ -31,12 +31,15 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 
 5. [Aula 5 - 26/10](https://drive.google.com/file/d/1G6EnrlQ5bvPYWo0s1n5CC3FXaDXN5exZ/view?usp=drive_link)<br>
 
-6. [Aula 6 - 27/10](https://drive.google.com/file/d/1lVCnRYOH-yOCuc4s1SOAJ49486_ovpS8/view?usp=drive_link) - [ATIVIDADE DE PESQUISA em LABORATORIO](https://drive.google.com/file/d/1Ff1nxT3JSkzOeGWRY7X8HTDIETLccqYi/view?usp=drive_link)<br>
+
+6. [Aula 6 - 27/10](https://drive.google.com/file/d/1lVCnRYOH-yOCuc4s1SOAJ49486_ovpS8/view?usp=sharing) - [Classificadores Clássicos para Texto: Naive Bayes, Regressão Logística e SVM](https://drive.google.com/file/d/1Ff1nxT3JSkzOeGWRY7X8HTDIETLccqYi/view?usp=drive_link)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[ATIVIDADE DE PESQUISA em LABORATORIO](https://drive.google.com/file/d/1lVCnRYOH-yOCuc4s1SOAJ49486_ovpS8/view?usp=drive_link)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[Dataset: intents_lab_26-10.csv](https://drive.google.com/file/d/1CxTWGUtrfcFJyHf23z6713PHUtFZUqVH/view?usp=sharing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[Snippet - Ponto de Partida](https://colab.research.google.com/drive/1596R1QQOJqmbX4XXtvYUUDbNpgKEI56a)<br>
 
-6. [Aula 7 - 28/10](https://drive.google.com/file/d/1rBSlsHVK3bYbaMl30muuuifbNdPeVqgq/view?usp=drive_link) - AV1
-
+6. [Aula 7 - 28/10](https://drive.google.com/file/d/1rBSlsHVK3bYbaMl30muuuifbNdPeVqgq/view?usp=drive_link) - NOVO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[AV1 - Instruções](https://drive.google.com/file/d/1rBSlsHVK3bYbaMl30muuuifbNdPeVqgq/view?usp=drive_link)<br>
+7. [Aula 8 - 29/10]() - NOVO
 <!--7. [Aula 7 - 25/09](https://drive.google.com/file/d/1XemeOVBE-txT0ZPp2xNuLXEowdUX-vbQ/view?usp=sharing)<br>
          [Script SQL — Massa de Dados "Operação Fênix" (FPS)](https://drive.google.com/file/d/1FFzMdjeOUzViHps3cIIdfaLlLBMZtpN4/view?usp=sharing)<br>
 8. [Aula 8 - 28/09](https://drive.google.com/file/d/1GHdVbYk6r1up83u55HAG3rYkRbjoO0dw/view?usp=sharing)<br>-->
