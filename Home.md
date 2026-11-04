@@ -32,8 +32,8 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 
 5. [Aula 5 - 26/10](https://drive.google.com/file/d/1G6EnrlQ5bvPYWo0s1n5CC3FXaDXN5exZ/view?usp=drive_link): Representações de Texto: do BoW aos Embeddings<br>
 
-6. [Aula 6 - 27/10](https://drive.google.com/file/d/1Ff1nxT3JSkzOeGWRY7X8HTDIETLccqYi/view?usp=drive_link): Classificadores Clássicos para Texto: Naive Bayes, Regressão Logística e SVM (NOVO)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[ATIVIDADE DE PESQUISA em LABORATORIO](https://drive.google.com/file/d/1lVCnRYOH-yOCuc4s1SOAJ49486_ovpS8/view?usp=drive_link)<br>
+6. [Aula 6 - 27/10](https://drive.google.com/file/d/1lVCnRYOH-yOCuc4s1SOAJ49486_ovpS8/view?usp=drive_link): Classificadores Clássicos para Texto: Naive Bayes, Regressão Logística e SVM (NOVO)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[ATIVIDADE DE PESQUISA em LABORATORIO INVESTIGATIVO](https://drive.google.com/file/d/1Ff1nxT3JSkzOeGWRY7X8HTDIETLccqYi/view?usp=drive_link)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[Dataset: intents_lab_26-10.csv](https://drive.google.com/file/d/1CxTWGUtrfcFJyHf23z6713PHUtFZUqVH/view?usp=sharing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[Snippet - Ponto de Partida](https://colab.research.google.com/drive/1596R1QQOJqmbX4XXtvYUUDbNpgKEI56a)<br>
 
