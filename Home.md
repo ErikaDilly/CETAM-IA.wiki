@@ -48,4 +48,5 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[Chatbot Telefonia](https://colab.research.google.com/drive/1ac6_fnMquMz7VoGaZuuTdp_oFHqFf4pr?usp=sharing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[Chatbot Hotel](https://colab.research.google.com/drive/1mUsE3OnRGbDCiJjhQmrOICDpqtA_Ye0f?usp=sharing)<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[RELATÓRIO DE FALHAS — VERSÃO ENXUTA](https://docs.google.com/document/d/1a1d9VxKUj4_-Spx2Zdxl97q2fQj6Ws7Q7qpBJ2cblOo/edit?usp=sharing)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[RELATÓRIO DE FALHAS — VERSÃO ENXUTA](https://docs.google.com/document/d/1a1d9VxKUj4_-Spx2Zdxl97q2fQj6Ws7Q7qpBJ2cblOo/edit?usp=sharing)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[RELATÓRIO DE FALHAS — REFERENCIA PREENCHIDO](https://docs.google.com/document/d/1qIF9Sd_Rrc4n3oyM8tJwPteDJj5JATkrglYxMJ5SMaw/edit?usp=sharing)
