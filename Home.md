@@ -39,9 +39,11 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 
 6. [Aula 7 - 28/10](https://drive.google.com/file/d/13AAuyHDRr1YerfywymJyNmXR_A11J2-4/view?usp=drive_link): Chatbots Baseados em Regras: Regex, Dicionários e Fluxos (NOVO)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🔗[AV1:Relatório de Pré-processamento e Representação de Texto - Instruções](https://drive.google.com/file/d/1rBSlsHVK3bYbaMl30muuuifbNdPeVqgq/view?usp=drive_link) - Avaliação já disponível no Classroom, Data de Entrega: 03/11/2026 (próxima terça-feira até às 19h).<br>
-7. ~[Aula 8 - 29/10]() - NOVO~
+7. [Aula 8 - 29/10]() - Atividade Pratica Presencial em Laboratório
+8. [Aula 9 - 03/11]() - Atividade Pratica Presencial em Laboratório
+9. [Aula 10 - 04/11]() - Atividade Pratica Presencial em Laboratório
 
-7. ~[Aula 8 - 05/11 - AV 3]()<br>
+10. [Aula 11 - 05/11 - AV 3](https://docs.google.com/document/d/1a1d9VxKUj4_-Spx2Zdxl97q2fQj6Ws7Q7qpBJ2cblOo/edit?usp=sharing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[Chatbot Pizzaria](https://colab.research.google.com/drive/1-Hw7U-wAa2zihPFWtYMldSmkDYImf7D3?usp=sharing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[Chatbot Concessionaria de Água](https://colab.research.google.com/drive/1E-k-ThRWfI6uEs6pcX95UqAfImllSszu?usp=sharing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[Chatbot RH](https://colab.research.google.com/drive/1zqCp7FNPWbkv67fay4QA-bCoP0xKfEXG?usp=sharing)<br>
@@ -49,4 +51,4 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[Chatbot Hotel](https://colab.research.google.com/drive/1mUsE3OnRGbDCiJjhQmrOICDpqtA_Ye0f?usp=sharing)<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[RELATÓRIO DE FALHAS — VERSÃO ENXUTA](https://docs.google.com/document/d/1a1d9VxKUj4_-Spx2Zdxl97q2fQj6Ws7Q7qpBJ2cblOo/edit?usp=sharing)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[RELATÓRIO DE FALHAS — REFERENCIA PREENCHIDO](https://docs.google.com/document/d/1qIF9Sd_Rrc4n3oyM8tJwPteDJj5JATkrglYxMJ5SMaw/edit?usp=sharing)
+<!--&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - 🔗[RELATÓRIO DE FALHAS — REFERENCIA PREENCHIDO](https://docs.google.com/document/d/1qIF9Sd_Rrc4n3oyM8tJwPteDJj5JATkrglYxMJ5SMaw/edit?usp=sharing)-->
